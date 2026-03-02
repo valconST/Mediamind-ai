@@ -1,0 +1,2 @@
+# MediaMind AI
+First commit
